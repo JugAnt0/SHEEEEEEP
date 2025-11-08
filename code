@@ -1,0 +1,89 @@
+import random
+import time
+
+print("Welcome to the sheep game!!!!")
+time.sleep(1)
+print("1.- Start Game")
+time.sleep(0.5)
+print("2.- Exit")
+
+option = int(input("Select an option: "))
+
+if option == 2:
+    print("Exiting...")
+    
+elif option == 1:
+    
+    print("Starting Game...")
+    time.sleep(3)
+    print("SHEEEEEEEEEEEEEEEEEEEEEEEEEEEEPP")
+    time.sleep(2)
+    print("-------CHAPTER 1-------")
+    time.sleep(1)
+    print("On a random tuesday, while counting his 100 sheep, a farmer noticed that the water was infected with a potion of flotation.")
+    time.sleep(3)
+    print("Suddenly, some of his sheep started to float away into the sky.")
+    time.sleep(3)
+    f = ( random.randint(1,100) )
+    while True:
+        guess = int(input("How many are left?: "))
+        print("If you guess right, you continue, if not, try again")
+        while guess != f:
+            if guess < f:
+                print("Too low, try again")
+                guess = int(input("There were 100 sheeps and some flew away, how many are left?: "))
+            elif guess > f:
+                print("Too high, try again")
+                guess = int(input("There were 100 sheep and some flew away, how many are left?: "))
+        
+        print("Congratulations, you guessed right! There are", f, "sheep left!")
+        break
+time.sleep(2)
+print("Next chapter loading...")
+time.sleep(4)
+print("-------CHAPTER 2-------")
+time.sleep(1)
+print("While pastoring his ", f, "sheep, the farmer saw a wolf approaching his herd.")
+time.sleep(2)
+print("He tries to defend them by throwing stones at it.")
+time.sleep(2)
+s = int(input("How many stones does he throw at the wolf?: "))
+print("The farmer threw", s, "stones at the wolf.")
+time.sleep(2)
+print("Of those stones, only", s - ( random.randint(1,s) ), "hit the wolf, and the wolf ran away scared.")
+
+e = input("Do you want to continue to the next chapter? yes or no: ")
+if e.lower() == "yes":
+    print("Loading chapter 3...")
+    time.sleep(4)
+    print("-------CHAPTER 3-------")
+    time.sleep(1)
+    print("After scaring away the wolf, the farmer continued to pasture his sheep.")
+    time.sleep(2)
+    print("While walking toward the forest, he stumbled upon a river.")
+    time.sleep(2)
+    print("What does he do?")
+    time.sleep(1)
+    print("1.- Cross the river")
+    print("2.- Follow the river")
+    print("3.- Go back home")
+    choice = int(input("Select an option: "))
+    if choice == 1:
+        print("He crossed the river safely and continued pasturing your sheep.")
+        time.sleep(2)
+    elif choice == 2:
+        print("He followed the river and fell.")
+        time.sleep(2)
+        print("He drowned ")
+        time.sleep(1)
+        print("His sheep were freed and felt overjoyed and lived happily ever after.")
+        time.sleep(2)
+    elif choice == 3:
+        print("He went back home with his sheep and died cause a sheep hit him from the sky..")
+        time.sleep(2)
+    else:
+        print("Invalid option, the farmer decides to go back home and dies cause a sheep hit him from the sky.")
+        time.sleep(2)
+    print("Thank you for playing the sheep game!")
+else:
+    print("Thank you for playing the sheep game!")
